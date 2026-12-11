@@ -12,6 +12,7 @@
     ./home-modules/wayland/wofi.nix
     ./home-modules/programs/opencode.nix
     ./home-modules/programs/claude-code.nix
+    ./home-modules/programs/orca.nix
   ];
 
   home.username = "iskyd";
