@@ -3,8 +3,8 @@
 let
   unstable = import (builtins.fetchTarball {
     # pinned: bump rev + sha256 (nix-prefetch-url --unpack <url>) to update
-    url = "https://github.com/NixOS/nixpkgs/archive/3ec636362e1816bc2f0888fa0fa2c69f1bc9e504.tar.gz";
-    sha256 = "177diqkiwphjyqpk2n6nisayx840x28ksvq99kkyi2xsn37fp4md";
+    url = "https://github.com/NixOS/nixpkgs/archive/9215894a320ddc5c43b6bae70a5aee66b7fe061a.tar.gz";
+    sha256 = "0qlc75ijn4jqqdpgf77zixny8g3whizyvzy63bdhkvzspr92j75c";
   }) {
     config = {
       allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
